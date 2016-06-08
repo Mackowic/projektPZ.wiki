@@ -1,1 +1,0 @@
-![Schemat](http://i.imgur.com/xVdJ0Pz.png?1)
