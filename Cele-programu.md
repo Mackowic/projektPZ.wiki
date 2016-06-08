@@ -1,4 +1,5 @@
 Cel projektu:
+
 Stworzenie programu do zarządzania projektami. 
 
 Tworzenie składało się z sześciu etapów:
