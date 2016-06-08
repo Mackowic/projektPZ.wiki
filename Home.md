@@ -7,8 +7,8 @@ Task Project Menager to nowoczesne narzędzie do zarządzania zadaniami. Starann
 ***
 ###Użytkownicy
 
-Admin - osoba posiadająca największe uprawnienia. Domyślnie stworzony użytkownik. Dodaje nowych pracowników. 
+**Admin** - osoba posiadająca największe uprawnienia. Domyślnie stworzony użytkownik. Dodaje nowych pracowników. 
 
-Kierownik - osoba, która utworzyła projekt, posiadająca uprawnienia do zarządzania projektem. Jeżeli stworzysz własny projekt - zostaniesz kierownikiem tego projektu. 
+**Kierownik** - osoba, która utworzyła projekt, posiadająca uprawnienia do zarządzania projektem. Jeżeli stworzysz własny projekt - zostaniesz kierownikiem tego projektu. 
 
-Pracownik - osoba, która
+**Pracownik** - osoba, która
