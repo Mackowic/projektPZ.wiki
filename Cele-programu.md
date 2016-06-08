@@ -1,8 +1,8 @@
-Cel projektu:
+**Cel projektu:**
 
 Stworzenie programu do zarządzania projektami. 
 
-Tworzenie składało się z sześciu etapów:
+**Tworzenie składało się z sześciu etapów:**
 - zaprojektowanie bazy danych, GUI, logiki programu
 - moduł logowania - logowanie do aplikacji za pomocą hasła i loginu. Zarządzanie profilem
 - moduł zarządzania użytkownikami
