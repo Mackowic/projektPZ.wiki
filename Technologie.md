@@ -1,18 +1,19 @@
 **W programie zostały wykorzystane technologie:**
 
 
-JavaFx
+* JavaFx
 
-Java
+* Java
 
-MySql
+* MySql
+
 
 
 
 **Biblioteki:**
 
-javax.mail
+* javax.mail
 
-PDFBox
+* PDFBox
 
-JFreeChart
+* JFreeChart
