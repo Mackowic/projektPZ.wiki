@@ -1,4 +1,4 @@
-![uprawnienia](http://i.imgur.com/qQGIT3e.png?1)
+![uprawnienia](http://i.imgur.com/s4qrPAd.png?1)
 
 ###Użytkownicy
 
