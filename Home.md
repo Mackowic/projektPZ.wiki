@@ -5,6 +5,7 @@
 Task Project Menager to nowoczesne narzędzie do zarządzania zadaniami. Starannie zaprojektowany pomaga w organizacji grup projektowych oraz samych projektów. Aplikacja pozwala nam monitorować postępy prac a nawet generować raporty z zadań.
 
 ***
+### Użytkownicy
 
 Admin - osoba posiadająca największe uprawnienia. Domyślnie stworzony użytkownik. Dodaje nowych pracowników. 
 
