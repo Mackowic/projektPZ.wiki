@@ -8,10 +8,6 @@
 * MySql
 
 
-
-
-
-
 **Biblioteki:**
 
 * javax.mail
