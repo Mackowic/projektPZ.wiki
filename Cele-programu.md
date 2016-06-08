@@ -1,5 +1,4 @@
 
-***
 **Cel projektu:**
 
 Stworzenie programu do zarządzania projektami. 
