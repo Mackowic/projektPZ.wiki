@@ -2,4 +2,6 @@
 
 
 
-**Task Project Menager** to nowoczesne narzędzie do zarządzania projektami. Starannie zaprojektowany pomaga w organizacji grup projektowych oraz samych projektów. Aplikacja pozwala nam tworzyć zadania, monitorować postępy prac, a nawet generować raporty.
+**Task Project Menager** to nowoczesne narzędzie do zarządzania projektami. 
+
+Starannie zaprojektowany pomaga w organizacji grup projektowych oraz samych projektów. Aplikacja pozwala nam tworzyć zadania, monitorować postępy prac, a nawet generować raporty.
