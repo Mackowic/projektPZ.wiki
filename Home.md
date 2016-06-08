@@ -1,6 +1,7 @@
 ![Task Project Menager](http://i.imgur.com/h6phkHn.jpg?1)
 
 ### **Opis programu**
-***
 
 Task Project Menager to nowoczesne narzędzie do zarządzania zadaniami. Starannie zaprojektowany pomaga w organizacji grup projektowych oraz samych projektów. Aplikacja pozwala nam monitorować postępy prac a nawet generować raporty z zadań.
+
+***
