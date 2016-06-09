@@ -1,6 +1,8 @@
 ![ERD](http://i.imgur.com/stNNEWY.png?1)
 
 
+
+
 Tabela **'Tokens'** przechowuje kody do zmiany hasła. 
 
 Tabela **'Użytkownicy'** zawiera najważniejsze informacje o użytkownikach (imię, nazwisko, adres e-mail,telefon itp.).
