@@ -4,6 +4,7 @@
 ![Admin logika](http://i.imgur.com/8s4KWvQ.png?1)
 
 Istnieje możliwość przemieszczania się z poziomu bocznego menu pomiędzy oknami:
+
 'Moje zadania', 'Projekty', 'Moje dane', 'Użytkownicy'. 
 
 Zielonym kolorem oznaczony wspólny ekran startowy, dla wszystkich użytkowników.
@@ -19,6 +20,7 @@ W prostokątnych kontenerach zaznaczone ekrany, natomiast przy strzałkach wypis
 ![uzytkownik logika](http://i.imgur.com/M0KtyOO.png?1)
 
 Istnieje możliwość przemieszczania się z poziomu bocznego menu pomiędzy oknami:
+
 'Moje zadania', 'Projekty', 'Moje dane', 'Testuj'. 
 
 Zielonym kolorem oznaczony wspólny ekran - startowy, dla wszystkich użytkowników.
